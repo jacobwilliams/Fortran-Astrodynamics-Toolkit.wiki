@@ -1,5 +1,3 @@
-Welcome to the Fortran-Astrodynamics-Toolkit wiki!
-
 ### Citations of Fortran-Astrodynamics-Toolkit
 
 [ [Google Scholar Search] ](https://scholar.google.com/scholar?hl=en&q=%22Fortran+Astrodynamics+Toolkit%22)
